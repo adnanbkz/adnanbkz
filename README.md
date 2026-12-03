@@ -32,12 +32,13 @@ En **noticiasde.ia** cuento las noticias de IA, software y ciberseguridad en ví
 
 ## Stack
 
-| Área | Tecnologías |
-|---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=java,maven,cs,dotnet,nodejs,python" height="40"> |
-| **Frontend y móvil** | <img src="https://skillicons.dev/icons?i=ts,js,react,astro,vite,tailwind,kotlin,androidstudio" height="40"> |
-| **IoT y datos** | <img src="https://skillicons.dev/icons?i=raspberrypi,arduino,postgres,mysql,mongodb,azure,docker" height="40"> |
-| **Día a día** | <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,githubactions,netlify,linux,apple" height="40"> |
+<table align="center">
+  <tr><th>Área</th><th>Tecnologías</th></tr>
+  <tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=java,maven,cs,dotnet,nodejs,python" height="40"></td></tr>
+  <tr><td><b>Frontend y móvil</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,react,astro,vite,tailwind,kotlin,androidstudio" height="40"></td></tr>
+  <tr><td><b>IoT y datos</b></td><td><img src="https://skillicons.dev/icons?i=raspberrypi,arduino,postgres,mysql,mongodb,azure,docker" height="40"></td></tr>
+  <tr><td><b>Día a día</b></td><td><img src="https://skillicons.dev/icons?i=idea,vscode,git,github,githubactions,netlify,linux,apple" height="40"></td></tr>
+</table>
 
 ## Proyectos destacados
 
